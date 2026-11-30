@@ -26,8 +26,8 @@ export function ProofShowcase() {
   return <section className="wt-platform" id="platform" aria-labelledby="platform-title">
     <div className="wt-container">
       <Image className="wt-dep-logo" src="/refresh/hbi-dep-logo.png" alt="Powered by HBI Digital Experience Platform" width={1350} height={220} sizes="(max-width: 700px) 88vw, 650px" />
-      <h2 id="platform-title">Find new opportunities. Serve customers more easily. See what’s working.</h2>
-      <p className="wt-platform-intro">HBI gives small teams digital tools and hands-on help with outreach, customer requests, and deciding what to improve next.</p>
+      <h2 id="platform-title">Find the right opportunities. Make the next step easier. Know what to improve.</h2>
+      <p className="wt-platform-intro">HBI’s Digital Experience Platform combines practical digital tools with hands-on support, helping small teams pursue opportunities, serve customers and improve without managing every step alone.</p>
       <p className={focusStyles.foundationScope}>Platform foundations delivered for LIA, EJC and HBI STEAM</p>
       <ul className="wt-foundation" aria-label="Platform foundations delivered for LIA, EJC and HBI STEAM">{platformFoundation.map(item => <li key={item}>{item}</li>)}</ul>
       <article className="wt-platform-capability" aria-labelledby="virtual-front-desk-capability-title">
