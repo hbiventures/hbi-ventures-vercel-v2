@@ -51,7 +51,8 @@ test('homepage retains assessment and platform hierarchy without Academy partner
   assert.match(homepage, /<InnovationNavigator/);
   assert.match(homepage, /<ProofShowcase/);
   assert.ok(homepage.indexOf('<ProofShowcase') < homepage.indexOf('<WorkflowTheatre'));
-  assert.match(platform, /AI-powered platform developed within the HBI Innovation Foundry/);
+  assert.match(platform, /Find the right opportunities\. Make the next step easier\. Know what to improve\./);
+  assert.match(platform, /HBI’s Digital Experience Platform combines practical digital tools with hands-on support, helping small teams pursue opportunities, serve customers and improve without managing every step alone\./);
   assert.match(platform, /Powered by HBI Digital Experience Platform/);
   assert.match(platform, /projectStories\.map/);
   assert.doesNotMatch(platform, /live visitors|conversion lift|uptime/i);
